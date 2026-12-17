@@ -4,6 +4,7 @@
         <remote name="fog"
                 fetch="https://github.com" clone-depth="1" />
 
+        <project path="lineage-sdk" name="crdroidandroid/android_lineage-sdk" remote="fog" revision="17.0" />
         <!-- Sync trees -->
         <!-- <project path="kernel/xiaomi/fog" name="SourceLab081/uvite"  remote="fog" revision="vauxite-fog" />-->
         <project path="device/xiaomi/fog" name="SourceLab081/device_fog" remote="fog" revision="17-LumineDroid" />
